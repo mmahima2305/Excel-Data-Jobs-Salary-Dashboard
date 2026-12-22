@@ -208,8 +208,3 @@ Suggested repository layout:
 - Add distinct vacancy identification and standardize country and platform labels.
 - Extend the analysis to trends over time, remote work, skills or salary ranges.
 
-## Acknowledgements and Data Source
-
-Workbook metadata credits **Luke Barousse**. Add the original dataset/tutorial URL and any relevant attribution or license information here before publishing the repository.
-
-<!-- Replace this comment with the original dataset URL, tutorial/course URL (if applicable), and verified license/redistribution terms. -->
